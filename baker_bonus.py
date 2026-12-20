@@ -14,3 +14,4 @@ for dataset in range(10):
     
     for sold in range(len(sold_goods)):
         sold_goods[sold] = int(sold_goods[sold])
+        
